@@ -1,0 +1,510 @@
+[2026-06-21T03:16:45.691Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 8480 --ipc-path Unity-Upm-8480 -l 2 --log-file C:\\Users\\glies\\piano_study/Logs/upm.log
+[2026-06-21T03:16:45.729Z][INFO] IPC server started (IPC path=Unity-Upm-8480).
+[2026-06-21T03:16:45.729Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-8480.
+[2026-06-21T03:16:49.896Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:16:49.999Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:16:50.012Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:16:50.179Z][INFO] config:project:get-registries --> 200 (180 ms)
+[2026-06-21T03:16:50.477Z][INFO] project:list-packages --> 200 (581 ms)
+[2026-06-21T03:16:50.479Z][INFO] project:list-packages --> 200 (467 ms)
+[2026-06-21T03:16:57.847Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:16:57.882Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:16:58.224Z][INFO] project:list-packages --> 200 (377 ms)
+[2026-06-21T03:16:58.266Z][INFO] project:list-packages --> 200 (384 ms)
+[2026-06-21T03:17:00.776Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:00.967Z][INFO] project:list-packages --> 200 (191 ms)
+[2026-06-21T03:17:00.987Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:17:00.992Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T03:17:03.946Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:17:04.382Z][INFO] packages:get-packageinfo --> 200 (436 ms)
+[2026-06-21T03:17:05.046Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:06.992Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:07.274Z][INFO] project:list-packages --> 200 (2228 ms)
+[2026-06-21T03:17:07.532Z][INFO] project:list-packages --> 200 (540 ms)
+[2026-06-21T03:17:21.899Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:22.102Z][INFO] project:list-packages --> 200 (203 ms)
+[2026-06-21T03:17:22.143Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:22.286Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:17:22.293Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:17:22.331Z][INFO] project:list-packages --> 200 (188 ms)
+[2026-06-21T03:17:22.598Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:17:22.625Z][INFO] packages:get-packageinfo --> 200 (27 ms)
+[2026-06-21T03:17:23.433Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:23.611Z][INFO] project:list-packages --> 200 (178 ms)
+[2026-06-21T03:17:56.524Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:56.699Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-06-21T03:17:56.764Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:56.905Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:17:56.913Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-06-21T03:17:56.964Z][INFO] project:list-packages --> 200 (200 ms)
+[2026-06-21T03:17:57.231Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:17:57.654Z][INFO] packages:get-packageinfo --> 200 (423 ms)
+[2026-06-21T03:17:58.109Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:17:59.793Z][INFO] project:list-packages --> 200 (1684 ms)
+[2026-06-21T03:18:43.752Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:18:43.958Z][INFO] project:list-packages --> 200 (206 ms)
+[2026-06-21T03:18:44.003Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:18:44.165Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:18:44.195Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-06-21T03:18:44.195Z][INFO] config:project:get-registries --> 200 (30 ms)
+[2026-06-21T03:18:44.431Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:18:44.849Z][INFO] packages:get-packageinfo --> 200 (418 ms)
+[2026-06-21T03:18:45.219Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:18:46.916Z][INFO] project:list-packages --> 200 (1697 ms)
+[2026-06-21T03:22:17.436Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:17.659Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:17.671Z][INFO] project:list-packages --> 200 (235 ms)
+[2026-06-21T03:22:17.815Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:22:17.822Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:22:17.878Z][INFO] project:list-packages --> 200 (219 ms)
+[2026-06-21T03:22:18.030Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:22:18.445Z][INFO] packages:get-packageinfo --> 200 (415 ms)
+[2026-06-21T03:22:18.951Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:21.158Z][INFO] project:list-packages --> 200 (2207 ms)
+[2026-06-21T03:22:23.367Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:23.546Z][INFO] project:list-packages --> 200 (179 ms)
+[2026-06-21T03:22:23.605Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:23.747Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:22:23.754Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:22:23.797Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-06-21T03:22:24.030Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:22:24.054Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-06-21T03:22:24.959Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:25.131Z][INFO] project:list-packages --> 200 (172 ms)
+[2026-06-21T03:22:51.194Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:51.388Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T03:22:51.446Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:51.594Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:22:51.599Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T03:22:51.639Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T03:22:51.845Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:22:52.557Z][INFO] packages:get-packageinfo --> 200 (712 ms)
+[2026-06-21T03:22:52.682Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:22:54.568Z][INFO] project:list-packages --> 200 (1885 ms)
+[2026-06-21T03:25:30.909Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:31.108Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-06-21T03:25:31.134Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:31.277Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:25:31.283Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-06-21T03:25:31.324Z][INFO] project:list-packages --> 200 (190 ms)
+[2026-06-21T03:25:31.474Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:25:31.975Z][INFO] packages:get-packageinfo --> 200 (501 ms)
+[2026-06-21T03:25:32.167Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:35.402Z][INFO] project:list-packages --> 200 (3235 ms)
+[2026-06-21T03:25:40.771Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:40.986Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-06-21T03:25:41.047Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:41.201Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:25:41.208Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:25:41.256Z][INFO] project:list-packages --> 200 (209 ms)
+[2026-06-21T03:25:41.468Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:25:41.497Z][INFO] packages:get-packageinfo --> 200 (29 ms)
+[2026-06-21T03:25:42.415Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:25:42.604Z][INFO] project:list-packages --> 200 (189 ms)
+[2026-06-21T03:27:30.801Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:30.997Z][INFO] project:list-packages --> 200 (195 ms)
+[2026-06-21T03:27:31.024Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:31.169Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:27:31.180Z][INFO] config:project:get-registries --> 200 (11 ms)
+[2026-06-21T03:27:31.226Z][INFO] project:list-packages --> 200 (202 ms)
+[2026-06-21T03:27:31.349Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:27:31.758Z][INFO] packages:get-packageinfo --> 200 (409 ms)
+[2026-06-21T03:27:32.258Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:34.009Z][INFO] project:list-packages --> 200 (1751 ms)
+[2026-06-21T03:27:36.426Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:36.615Z][INFO] project:list-packages --> 200 (189 ms)
+[2026-06-21T03:27:36.655Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:36.798Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:27:36.805Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:27:36.850Z][INFO] project:list-packages --> 200 (195 ms)
+[2026-06-21T03:27:37.063Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:27:37.086Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-06-21T03:27:37.906Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:27:38.072Z][INFO] project:list-packages --> 200 (166 ms)
+[2026-06-21T03:33:00.245Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:33:00.452Z][INFO] project:list-packages --> 200 (207 ms)
+[2026-06-21T03:33:00.509Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:33:00.671Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:33:00.711Z][INFO] project:list-packages --> 200 (202 ms)
+[2026-06-21T03:33:00.711Z][INFO] config:project:get-registries --> 200 (40 ms)
+[2026-06-21T03:33:00.959Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:33:01.429Z][INFO] packages:get-packageinfo --> 200 (470 ms)
+[2026-06-21T03:33:01.950Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:33:03.640Z][INFO] project:list-packages --> 200 (1689 ms)
+[2026-06-21T03:34:08.277Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:08.455Z][INFO] project:list-packages --> 200 (178 ms)
+[2026-06-21T03:34:08.496Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:08.623Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:34:08.630Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:34:08.680Z][INFO] project:list-packages --> 200 (184 ms)
+[2026-06-21T03:34:08.830Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:34:09.252Z][INFO] packages:get-packageinfo --> 200 (422 ms)
+[2026-06-21T03:34:09.587Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:11.284Z][INFO] project:list-packages --> 200 (1697 ms)
+[2026-06-21T03:34:20.779Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:20.974Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T03:34:21.019Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:21.180Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:34:21.231Z][INFO] config:project:get-registries --> 200 (51 ms)
+[2026-06-21T03:34:21.234Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-06-21T03:34:21.435Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:34:21.461Z][INFO] packages:get-packageinfo --> 200 (26 ms)
+[2026-06-21T03:34:22.263Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:34:22.442Z][INFO] project:list-packages --> 200 (179 ms)
+[2026-06-21T03:41:44.348Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:41:44.531Z][INFO] project:list-packages --> 200 (183 ms)
+[2026-06-21T03:41:44.571Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:41:44.734Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:41:44.770Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-06-21T03:41:44.770Z][INFO] config:project:get-registries --> 200 (36 ms)
+[2026-06-21T03:41:44.951Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:41:45.402Z][INFO] packages:get-packageinfo --> 200 (451 ms)
+[2026-06-21T03:41:45.757Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:41:47.486Z][INFO] project:list-packages --> 200 (1729 ms)
+[2026-06-21T03:42:03.751Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:42:03.929Z][INFO] project:list-packages --> 200 (177 ms)
+[2026-06-21T03:42:03.992Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:42:04.138Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:42:04.143Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T03:42:04.188Z][INFO] project:list-packages --> 200 (196 ms)
+[2026-06-21T03:42:04.414Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:42:04.440Z][INFO] packages:get-packageinfo --> 200 (26 ms)
+[2026-06-21T03:42:05.359Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:42:05.545Z][INFO] project:list-packages --> 200 (186 ms)
+[2026-06-21T03:52:30.863Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:31.077Z][INFO] project:list-packages --> 200 (214 ms)
+[2026-06-21T03:52:31.090Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:31.235Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:52:31.243Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-06-21T03:52:31.294Z][INFO] project:list-packages --> 200 (204 ms)
+[2026-06-21T03:52:31.452Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:52:31.913Z][INFO] packages:get-packageinfo --> 200 (461 ms)
+[2026-06-21T03:52:32.431Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:34.193Z][INFO] project:list-packages --> 200 (1762 ms)
+[2026-06-21T03:52:52.617Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:52.802Z][INFO] project:list-packages --> 200 (185 ms)
+[2026-06-21T03:52:52.869Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:53.013Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T03:52:53.020Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-06-21T03:52:53.061Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-06-21T03:52:53.301Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T03:52:53.325Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-06-21T03:52:54.234Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T03:52:54.403Z][INFO] project:list-packages --> 200 (169 ms)
+[2026-06-21T05:20:47.978Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:20:48.341Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:20:48.365Z][INFO] project:list-packages --> 200 (388 ms)
+[2026-06-21T05:20:48.521Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:20:48.579Z][INFO] config:project:get-registries --> 200 (58 ms)
+[2026-06-21T05:20:48.656Z][INFO] project:list-packages --> 200 (315 ms)
+[2026-06-21T05:20:48.825Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:20:49.273Z][INFO] packages:get-packageinfo --> 200 (448 ms)
+[2026-06-21T05:20:50.004Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:20:51.791Z][INFO] project:list-packages --> 200 (1788 ms)
+[2026-06-21T05:27:50.046Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:27:50.263Z][INFO] project:list-packages --> 200 (217 ms)
+[2026-06-21T05:27:50.287Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:27:50.452Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:27:50.479Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-06-21T05:27:50.480Z][INFO] config:project:get-registries --> 200 (28 ms)
+[2026-06-21T05:27:50.622Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:27:51.065Z][INFO] packages:get-packageinfo --> 200 (443 ms)
+[2026-06-21T05:27:51.507Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:27:53.196Z][INFO] project:list-packages --> 200 (1689 ms)
+[2026-06-21T05:28:00.893Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:28:01.082Z][INFO] project:list-packages --> 200 (189 ms)
+[2026-06-21T05:28:01.134Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:28:01.305Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:28:01.325Z][INFO] project:list-packages --> 200 (191 ms)
+[2026-06-21T05:28:01.325Z][INFO] config:project:get-registries --> 200 (20 ms)
+[2026-06-21T05:28:01.568Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:28:01.596Z][INFO] packages:get-packageinfo --> 200 (28 ms)
+[2026-06-21T05:28:02.416Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:28:02.588Z][INFO] project:list-packages --> 200 (172 ms)
+[2026-06-21T05:31:37.886Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:31:38.080Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T05:31:38.121Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:31:38.284Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:31:38.315Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T05:31:38.315Z][INFO] config:project:get-registries --> 200 (31 ms)
+[2026-06-21T05:31:38.466Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:31:38.888Z][INFO] packages:get-packageinfo --> 200 (422 ms)
+[2026-06-21T05:31:39.439Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:31:41.127Z][INFO] project:list-packages --> 200 (1688 ms)
+[2026-06-21T05:32:01.962Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:02.148Z][INFO] project:list-packages --> 200 (187 ms)
+[2026-06-21T05:32:02.202Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:02.365Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:32:02.393Z][INFO] project:list-packages --> 200 (191 ms)
+[2026-06-21T05:32:02.393Z][INFO] config:project:get-registries --> 200 (28 ms)
+[2026-06-21T05:32:02.583Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:32:02.608Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-06-21T05:32:03.567Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:03.742Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-06-21T05:32:07.665Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:07.842Z][INFO] project:list-packages --> 200 (177 ms)
+[2026-06-21T05:32:07.908Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:08.070Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:32:08.096Z][INFO] project:list-packages --> 200 (188 ms)
+[2026-06-21T05:32:08.097Z][INFO] config:project:get-registries --> 200 (28 ms)
+[2026-06-21T05:32:08.340Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:32:08.362Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-06-21T05:32:09.194Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:32:09.990Z][INFO] project:list-packages --> 200 (796 ms)
+[2026-06-21T05:43:09.093Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:43:09.357Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:43:09.373Z][INFO] project:list-packages --> 200 (280 ms)
+[2026-06-21T05:43:09.509Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:43:09.518Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-06-21T05:43:09.563Z][INFO] project:list-packages --> 200 (207 ms)
+[2026-06-21T05:43:09.701Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:43:10.145Z][INFO] packages:get-packageinfo --> 200 (444 ms)
+[2026-06-21T05:43:10.688Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:43:12.400Z][INFO] project:list-packages --> 200 (1712 ms)
+[2026-06-21T05:52:24.220Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:52:24.512Z][INFO] project:list-packages --> 200 (293 ms)
+[2026-06-21T05:52:24.527Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:52:24.718Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:52:24.795Z][INFO] config:project:get-registries --> 200 (77 ms)
+[2026-06-21T05:52:24.796Z][INFO] project:list-packages --> 200 (269 ms)
+[2026-06-21T05:52:24.963Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:52:25.423Z][INFO] packages:get-packageinfo --> 200 (460 ms)
+[2026-06-21T05:52:25.951Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:52:27.734Z][INFO] project:list-packages --> 200 (1783 ms)
+[2026-06-21T05:55:01.501Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-06-21T05:55:03.314Z][WARN] Requested version [1.16.0] for package [com.unity.services.core] overridden by minimum version [1.18.0].
+[2026-06-21T05:55:03.314Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.4].
+[2026-06-21T05:55:03.314Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.29].
+[2026-06-21T05:55:03.314Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-06-21T05:55:03.316Z][INFO] project:resolve-packages --> 200 (1815 ms)
+[2026-06-21T05:55:03.422Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:55:03.427Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T05:55:03.437Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:55:03.712Z][INFO] project:list-packages --> 200 (275 ms)
+[2026-06-21T05:55:34.343Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:55:34.414Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:55:35.009Z][INFO] project:list-packages --> 200 (666 ms)
+[2026-06-21T05:55:35.076Z][INFO] project:list-packages --> 200 (662 ms)
+[2026-06-21T05:55:38.000Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:55:38.320Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T05:55:38.327Z][INFO] project:list-packages --> 200 (327 ms)
+[2026-06-21T05:55:38.331Z][INFO] config:project:get-registries --> 200 (11 ms)
+[2026-06-21T05:55:39.552Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T05:55:39.991Z][INFO] packages:get-packageinfo --> 200 (440 ms)
+[2026-06-21T05:55:41.577Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T05:55:43.259Z][INFO] project:list-packages --> 200 (1682 ms)
+[2026-06-21T06:12:38.639Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T06:12:38.833Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-06-21T06:12:38.888Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T06:12:39.059Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T06:12:39.063Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-06-21T06:12:39.064Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T06:12:39.338Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-06-21T06:12:39.759Z][INFO] packages:get-packageinfo --> 200 (421 ms)
+[2026-06-21T06:12:40.207Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T06:12:41.676Z][INFO] project:list-packages --> 200 (1469 ms)
